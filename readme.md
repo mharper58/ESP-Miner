@@ -1,5 +1,5 @@
 [![](https://dcbadge.vercel.app/api/server/3E8ca2dkcC)](https://discord.gg/osmu)
-
+#mikes test
 ![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/bitaxeorg/esp-miner/total)
 ![GitHub commit activity](https://img.shields.io/github/commit-activity/t/bitaxeorg/esp-miner)
 ![GitHub contributors](https://img.shields.io/github/contributors/bitaxeorg/esp-miner)
